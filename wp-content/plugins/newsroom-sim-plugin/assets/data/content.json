@@ -1,0 +1,18 @@
+[
+    {
+        "id": "68a8c4b526446",
+        "type": "news",
+        "headline": "test",
+        "body": "Write the body of an article about the importance of regular exercise. The first paragraph should discuss the physical health benefits, such as reduced risk of chronic diseases. The second paragraph should focus on the mental health benefits, like improved mood and stress reduction",
+        "author": "test",
+        "category": "Breaking News",
+        "tags": "",
+        "featured_image": "https:\/\/picsum.photos\/300\/200",
+        "video_embed": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+        "breaking": false,
+        "pinned": false,
+        "scenario": "goa",
+        "timestamp": 1755890869,
+        "created_by": "op1"
+    }
+]

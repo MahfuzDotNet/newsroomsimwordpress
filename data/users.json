@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "full_name": "Platform Admin",
+        "email": "admin@newsroom.local",
+        "organization": "Training Organization",
+        "scenario_code": "",
+        "password_hash": "$2y$10$WEAKPI4gIPhwdU9AtqqqHOAeAhTEs20QG2sjTFwTFqF0.mO8HSKoq",
+        "role": "operator",
+        "status": "approved",
+        "created_at": "2025-08-29 20:25:08"
+    },
+    {
+        "id": 2,
+        "full_name": "Test Trainee",
+        "email": "trainee@newsroom.local",
+        "organization": "Test Organization",
+        "scenario_code": "TEST",
+        "password_hash": "$2y$10$hWWc6yMkMjBKpE4MqdvmgeOTf4YXeVX1QVKd69mgety6xQUlLkuM.",
+        "role": "trainee",
+        "status": "approved",
+        "created_at": "2025-08-29 20:25:08"
+    },
+    {
+        "id": 3,
+        "full_name": "Md. Mahfuzur Rahman",
+        "email": "mahfuzfsl@gmail.com",
+        "organization": "test",
+        "scenario_code": "goa",
+        "password_hash": "$2y$10$QUdcRkpvzC0faunKXjkzJeErOaewpQqpPIj8tWVB4TC7RI6O4cmme",
+        "role": "trainee",
+        "status": "pending",
+        "created_at": "2025-08-29 20:25:34"
+    }
+]

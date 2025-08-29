@@ -1,0 +1,225 @@
+1. Goal of the Project
+
+build a private website that simulates a mini newsroom for training exercises 
+
+to build this website strictly generate PHP backend + HTML frontend code 
+
+The site shows fake news articles and fake social media posts (Twitter, Facebook, Instagram).
+
+5 operators create and publish content quickly.
+
+Trainees from the client company register, get approved, log in, and can respond to posts.
+
+No real social media integration; everything is simulated.
+
+The site must have a link back to SignalBridge.com in the footer.
+
+SignalBridge.com itself stays untouched; no menus or links point to this site.
+
+2. Users & Roles
+A. Operators (5 people)
+
+Can create, edit, and publish news articles or social posts.
+
+Can publish posts using any author name (alias) without creating new WordPress users.
+
+Can schedule posts, pin posts to top, and use a quick-post panel for rapid posting.
+
+Can assign posts to different scenarios (training exercises like APCex, GOA).
+
+B. Trainees (many users)
+
+Can register themselves using a special form.
+
+Registration goes to an admin for approval.
+
+Once approved, can log in and interact with posts.
+
+Can reset passwords through standard WordPress flow.
+
+3. Site Access & Security
+
+Site is private: only logged-in users can see content.
+
+Public sees only a branded login page.
+
+Optional reCAPTCHA for registration/login.
+
+Login security: rate limiting, change default admin URL if needed.
+
+4. Content Types
+A. News Articles
+
+Fields: Headline, Featured Image, Body Text, Category, Tags
+
+Optional: YouTube/Vimeo video embed
+
+Optional: “Breaking” label for urgent news
+
+B. Social Posts (simulated)
+
+Layouts for: Tweet, Facebook, Instagram
+
+Fields: Avatar, Display Name, Handle, Timestamp, Text, Optional Media
+
+Show fake like/retweet/comment counts
+
+No real API calls to Twitter, Facebook, Instagram
+
+5. Pages & Feeds
+
+Home Page: Mixed feed of all news and social posts with filters:
+
+All | News | Tweets | Facebook | Instagram
+
+Category Pages: Separate by training scenario
+
+Single Post Pages: One page for each news/social post
+
+Mobile Responsive: Fully touch-friendly, fast, easy to read
+
+6. Design & User Experience
+
+Use a clean, newsroom-style theme (e.g., GeneratePress, Blockbase).
+
+Cards for posts:
+
+News card: image, category, headline, timestamp, alias, excerpt, video badge
+
+Tweet card: avatar, display name, handle, timestamp, text, media, icons (non-functional)
+
+FB/IG cards: believable typography, spacing
+
+Breaking banner for urgent posts
+
+Filters at top of feed
+
+Accessibility: proper headings, alt text, focus states
+
+7. Publishing Workflow (Operators)
+
+Choose content type: News Article or Social Post (Tweet/FB/IG)
+
+Set author alias per post
+
+Optionally schedule posts for specific times
+
+Pin posts to top of feed
+
+Quick-post panel for fast posting
+
+Assign posts to Scenario taxonomy for each exercise
+
+8. Scenario / Exercise Pages
+
+Each training exercise has a dedicated URL:
+
+Example: /APCex, /GOA
+
+Each page shows only content for that scenario (via Scenario taxonomy or filter)
+
+Preload these pages with sample content
+
+9. Registration & Approval Workflow
+
+Public sees login/registration page only
+
+Registration form collects: Name, Email (company domain), Organization, Scenario code (optional)
+
+Submission sends email to admin
+
+Admin approves → user gets email with login link
+
+Users can reset passwords through the branded login page
+
+10. Plugins / Tools (Suggested)
+
+Private site: Force Login / Restricted Site Access
+
+User approval: New User Approve / WP Approve User
+
+Front-end forms: Theme My Login / User Registration
+
+Author aliases: Co-Authors Plus (Guest Authors)
+
+Custom fields/layout: Advanced Custom Fields, Kadence Blocks, Gutenberg
+
+Roles & permissions: Members
+
+Video embeds: WordPress oEmbed (YouTube/Vimeo)
+
+Email: WP Mail SMTP
+
+Anti-spam: Login No Captcha reCAPTCHA
+
+11. Performance & Security
+
+Caching: Page + object caching
+
+Image compression for fast loading
+
+Rate limiting on login
+
+Hardened admin: optionally change login URL
+
+Minimal plugins, no external social API calls
+
+12. Deliverables
+
+WordPress site/theme installed on staging
+
+Custom Post Types & ACF Fields: News Article + Social Post
+
+Templates:
+
+Home feed + filters
+
+Single News Article
+
+Single Social Post (Tweet/FB/IG)
+
+Branded login/registration/forgot-password
+
+Preloaded scenario pages (/APCex, /GOA)
+
+Author aliasing working (Co-Authors Plus)
+
+Registration & approval flow active
+
+5 operator accounts created
+
+Sample posts (2–3 per type)
+
+Admin Quick-Start Guide (PDF)
+
+Adding aliases
+
+Posting News/Social
+
+Approving users
+
+Scheduling/pinning posts
+
+Managing scenario pages
+
+Mobile, accessibility, and performance checks
+
+13. Acceptance Criteria
+
+Site is fully private for non-logged-in users
+
+Operator can post multiple posts with different author names without new WP users
+
+Home feed mixes News + Social posts correctly
+
+YouTube/Vimeo embeds display responsively
+
+Registration requires manual approval
+
+Scenario pages show only scenario-specific content
+
+Footer links to SignalBridge.com
+
+Site responsive on iOS/Android
+
+No real social media API calls

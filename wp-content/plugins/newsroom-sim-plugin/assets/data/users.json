@@ -1,0 +1,58 @@
+[
+    {
+        "id": "op1",
+        "name": "Operator One",
+        "email": "operator1@newsroom.local",
+        "password": "$2y$10$rqYzkwt0m\/ZmlDLedxHEB.woz8x448YO81IaNFqy2\/3LMmYPRXhkS",
+        "role": "operator",
+        "organization": "Newsroom Training",
+        "created_at": 1755806310
+    },
+    {
+        "id": "op2",
+        "name": "Operator Two",
+        "email": "operator2@newsroom.local",
+        "password": "$2y$10$TPLiOULr1XByLwivgWlwUuMazG9PLEsQiCjB4rFhYDZgWArjvwZW2",
+        "role": "operator",
+        "organization": "Newsroom Training",
+        "created_at": 1755806310
+    },
+    {
+        "id": "op3",
+        "name": "Operator Three",
+        "email": "operator3@newsroom.local",
+        "password": "$2y$10$DUqk\/Ys1rWwHb4yUIn6aQOarGAwuvprpaYl9yXsclK.pTwhgdJETa",
+        "role": "operator",
+        "organization": "Newsroom Training",
+        "created_at": 1755806310
+    },
+    {
+        "id": "op4",
+        "name": "Operator Four",
+        "email": "operator4@newsroom.local",
+        "password": "$2y$10$fjNtBpPRk9oEjFN6gepeeO0FoEWx3Mz.1Tj7oslPqzSwTecazLemG",
+        "role": "operator",
+        "organization": "Newsroom Training",
+        "created_at": 1755806310
+    },
+    {
+        "id": "op5",
+        "name": "Operator Five",
+        "email": "operator5@newsroom.local",
+        "password": "$2y$10$t\/3FKyNXzbKQXrSViF3VvOqUIXYx.PbiG6QoElviYQa6H79MvR9Ve",
+        "role": "operator",
+        "organization": "Newsroom Training",
+        "created_at": 1755806310
+    },
+    {
+        "id": "68a77867d7a3a",
+        "name": "Mahfuzur Rahman",
+        "email": "test@gmail.com",
+        "password": "$2y$10$v6aBPyxAeT6kYHl2rtknFOwytX6jPQ5ovOag1CusK6BV3\/2HIME9O",
+        "role": "trainee",
+        "organization": "test",
+        "scenario_code": "",
+        "created_at": 1755807055,
+        "approved_at": 1755807055
+    }
+]
